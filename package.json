@@ -1,0 +1,40 @@
+{
+  "name": "dianote",
+  "version": "0.1.0",
+  "description": "Smart note-taking: capture voice journaling, summarize, tag, and link to your Obsidian vault",
+  "main": "dist-electron/main.js",
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite build && tsc -p electron/tsconfig.json && electron .",
+    "build": "vite build && tsc -p electron/tsconfig.json && electron-builder",
+    "preview": "vite build && tsc -p electron/tsconfig.json && electron .",
+    "vite:build": "vite build",
+    "electron:build": "tsc -p electron/tsconfig.json"
+  },
+  "dependencies": {
+    "openai": "^4.77.0",
+    "gray-matter": "^4.0.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  },
+  "build": {
+    "appId": "com.dianote.app",
+    "productName": "Dianote",
+    "mac": {
+      "category": "public.app-category.productivity",
+      "icon": "build/icon.icns",
+      "target": ["dmg", "zip"]
+    }
+  }
+}
