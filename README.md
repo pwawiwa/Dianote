@@ -73,13 +73,6 @@ In your vault template you can use:
 | `npm run dev` | Build app and run Electron (menu bar). |
 | `npm run build` | Build production app (DMG/ZIP). |
 
-## Tray icon
-
-The app uses a built-in document/note icon. To regenerate the tray icons (22×22 and Retina):
-
-```bash
-node scripts/create-tray-icon.js
-```
 
 Then run `npm run dev` again. Icons are written to `public/` and copied to `dist/` on build.
 
